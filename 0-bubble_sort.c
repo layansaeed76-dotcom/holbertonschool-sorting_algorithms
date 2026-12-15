@@ -1,5 +1,11 @@
 #include "sort.h"
 
+/**
+ * bubble_sort - sorts an array of integers in ascending order
+ * using the Bubble sort algorithm
+ * @array: the array to sort
+ * @size: number of elements in array
+ */
 void bubble_sort(int *array, size_t size)
 {
 	size_t i, j;
